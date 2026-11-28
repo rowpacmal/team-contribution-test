@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/rowpacmal/team-contribution-test/compare/v0.1.0...v0.1.1) (2026-11-28)
+
+
+### Fixed
+
+* **wallet:** show a dash instead of NaN for an invalid balance ([#17](https://github.com/rowpacmal/team-contribution-test/issues/17)) ([dc96f3a](https://github.com/rowpacmal/team-contribution-test/commit/dc96f3ae8931b976d22d6cd23e744c7502512e16))
+
 ## 0.1.0 (2026-10-19)
 
 
